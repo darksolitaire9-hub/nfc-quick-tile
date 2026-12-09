@@ -17,3 +17,12 @@ local.properties
 .env
 debug.keystore
 .android-preview/
+
+# Android release signing keys
+*.jks
+*.keystore
+key.properties
+
+# Local environment secrets
+.env.*
+!.env.example
