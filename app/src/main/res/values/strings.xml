@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NFC Quick Tile</string>
+    <string name="tile_label">NFC</string>
+
+    <string name="status_nfc_enabled">NFC enabled</string>
+    <string name="status_nfc_disabled">NFC disabled</string>
+    <string name="status_nfc_available">NFC available</string>
+    <string name="status_nfc_unavailable">NFC unavailable</string>
+
+    <string name="action_add_to_quick_settings">Add to Quick Settings</string>
+    <string name="action_open_nfc_settings">Open NFC Settings</string>
+    <string name="action_requesting_tile">Opening prompt…</string>
+
+    <string name="honest_explanation">Android restricts direct NFC switching by third-party apps. This shortcut opens your system NFC settings so you can change the setting there.</string>
+    <string name="explanation_title">How this tile works</string>
+
+    <string name="tile_subtitle_on">On · Open settings</string>
+    <string name="tile_subtitle_off">Off · Open settings</string>
+    <string name="tile_subtitle_available">Open settings</string>
+    <string name="tile_subtitle_unavailable">Hardware unavailable</string>
+
+    <string name="tile_state_desc_on">NFC is enabled. Tap to open system NFC settings.</string>
+    <string name="tile_state_desc_off">NFC is disabled. Tap to open system NFC settings.</string>
+    <string name="tile_state_desc_available">NFC is available. Tap to open system NFC settings.</string>
+    <string name="tile_state_desc_unavailable">NFC hardware is unavailable on this device.</string>
+
+    <string name="placement_added">NFC tile added to your Quick Settings panel.</string>
+    <string name="placement_already_added">NFC tile is already in your Quick Settings panel.</string>
+    <string name="placement_declined">Tile was not added. You can tap the button again or add it manually from Quick Settings edit mode.</string>
+    <string name="placement_error_generic">Unable to open the Quick Settings prompt on this device. Try adding the NFC tile manually via Quick Settings edit mode.</string>
+    <string name="placement_error_service_unavailable">Quick Settings placement service is unavailable on this device.</string>
+
+    <string name="manual_setup_title">Add manually on Android 12 &amp; earlier</string>
+    <string name="manual_setup_step_1">1. Swipe down twice from the top of your screen to expand Quick Settings.</string>
+    <string name="manual_setup_step_2">2. Tap the Edit (pencil) icon to view available tiles.</string>
+    <string name="manual_setup_step_3">3. Find the NFC tile under Connectivity and drag it into your active tiles.</string>
+
+    <string name="error_nfc_hardware_unavailable">This device does not appear to have NFC hardware, so NFC settings may not be available.</string>
+    <string name="error_nfc_settings_unavailable">System NFC settings could not be opened on this device.</string>
+    <string name="error_unexpected_launch">An unexpected error occurred while trying to open system settings.</string>
+
+    <string name="cd_nfc_hero_icon">NFC wireless wave emblem</string>
+    <string name="cd_status_icon">NFC status indicator</string>
+    <string name="cd_info_icon">Information</string>
+</resources>

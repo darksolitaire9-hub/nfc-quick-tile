@@ -1,0 +1,6 @@
+{
+  "name": "NFC Quick Tile",
+  "description": "Lightweight offline utility to add an NFC Quick Settings tile that opens system NFC settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
